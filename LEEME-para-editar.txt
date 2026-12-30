@@ -1,0 +1,62 @@
+OROPESA SIN LEY v29 - COMO JUGARLO Y COMO EDITARLO
+
+PARA JUGAR
+1. Descomprime el ZIP entero (no lo abras desde dentro del ZIP).
+2. Entra en la carpeta juego y abre index.html con Chrome o Edge.
+Version de internet: https://oropesasinley.github.io/
+
+PARA EDITAR
+No hay que instalar ni compilar nada: son archivos de texto.
+1. Haz una copia de la carpeta antes de tocar nada.
+2. Abre el archivo con Visual Studio Code (gratis) o con el Bloc de notas.
+3. Guarda y recarga la pagina del juego con Ctrl+F5.
+Si se queda en blanco o no arranca, pulsa F12, pestana "Consola": ahi dice el archivo y la linea del fallo.
+
+QUE HAY EN CADA ARCHIVO
+mod.js        Lo nuestro: Katy, Gusi, Santi, DJ Herrero, la Pena el Jaleo, El Medievo, El Cuchi-Trill, Aliko, el kebab, Lagartera, coches y misiones extra.
+manejo.js     Como se conducen los vehiculos: motor, agarre, derrapes, saltos, abolladuras, bici y burro.
+calle.js      Habilidades, pelea, frases de la gente (lista DICE), cuadrilla, casas y trabajos nuevos.
+afueras.js    Datos de las afueras: carreteras, rotondas, puentes, edificios, arboles, relieve y la foto aerea del suelo.
+campo.js      Levanta las afueras en 3D: letras de OROPESA, gasolineras, estacion y tren, autovia, senales, cementerio.
+calco.js      Tapias y patios calcados del Catastro y la foto aerea.
+vistas.js     Aspecto de las tapias de cada casa, segun la foto de fachada del Catastro.
+cierres.js    Une cada tapia con la casa o la tapia de al lado. Se genera solo.
+estado.js     Naves antiguas, naves modernas, ruinas y edificios deteriorados, segun el Catastro.
+charla.js     Chat de jugadores online (boton junto al mapa, tecla Y).
+plano.js      Mapa grande: que se ve al abrirlo y botones para enseñar cada tipo.
+canito.js     Mision de Canito: portales de la plaza y pedradas en el olivar (personajes inventados).
+casino.js     Casino La Bellota de Oro: edificio, sala, ruleta, tragaperras y baile (inventado, solo dinero del juego).
+coches.js     Los coches: medidas de cada modelo (const M), faros, llantas e interior. El de Gusi es "gus".
+pistas.js     Pistas de la calle Ferial: vallas, puertas, caminos y arboles (las medidas estan en mapa.js, const PISTAS; el 3D, en mod.js).
+grafica.js    Motor grafico: luz, niebla, sombras y acabado de pantalla. three.min.js es Three.js r188.
+arboles.js    Especies de arboles, hojas, y como se ven de cerca y de lejos.
+cieloabierto.js, lote.js   Luz del cielo en las calles y agrupado de piezas para que vaya fluido.
+apie.js       Por donde solo se puede ir a pie.
+fps.js        Contador de fotogramas de la esquina (se quita en Pausa).
+vecindad.js   Pedri (frases, tienda, rutina), la mochila y Miguel el rockero (frases, rutas, gestos y su voz).
+accion.js     Persecuciones, peleas, ladrones, juego de ritmo y petardos que usan las misiones.
+caras.js      Las caras en caricatura. Cada persona es una ficha dentro de FICHAS (piel, pelo, cejas, nariz, barba, ojos).
+misiones.js   Historia principal, dialogos y tiendas.
+extras.js     Mas misiones, taxi, ropa del protagonista, granadas.
+ciudad.js     Garaje, carreras, barrios y las dos ultimas misiones.
+juego.js      Controles, camara, mapa y menus.
+mundo.js      Trafico, policia, peatones y golpes.
+online.js y red.js   Multijugador.
+batalla_castillo.js   La Batalla del Castillo, tres contra tres: reglas, red, controles e interfaz.
+batalla_arsenal.js    Sus armas (precios, dano, cadencia...), manos, uniformes y sonidos.
+batalla_terreno.js    Alturas del castillo para las balas. Se genera solo: no tocar.
+pueblo.js, castillo.js, orozco.js, fachadas.js, negocios.js   Edificios y calles.
+datos.js, relieve.js, catastro.js, escala.js   Plano real del pueblo. Mejor no tocarlos.
+index.html    Pantalla de inicio, botones y estilos.
+
+CAMBIOS FACILES PARA EMPEZAR
+- Una frase: busca el texto en mod.js o misiones.js y cambialo sin borrar las comillas.
+- Lo que dice la gente por la calle: en calle.js, lista DICE. Anade frases entre comillas y separadas por comas.
+- La ropa: en mod.js, los personajes tienen colores como camisa: '#24507f'. Cambia ese codigo de color.
+- Un sitio: las posiciones van en metros reales (x, z).
+
+IMPORTANTE
+- Para jugar juntos, todos teneis que llevar la misma version.
+- Editar esta copia no cambia la web. Para subir cambios hay que pasarselos al dueno del repositorio.
+- No borreis CREDITOS.txt ni los creditos del menu: el mapa del IGN, el Catastro y las bibliotecas obligan a citarlos.
+- Si anadis a alguien real, que sea mayor de edad y os de permiso.

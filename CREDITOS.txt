@@ -1,0 +1,27 @@
+OROPESA SIN LEY v17 (escala real 1:1) - CREDITOS Y LICENCIAS
+
+Datos y referencias del mapa (tambien visibles en el menu del juego)
+- Plano: (c) Instituto Geografico Nacional (IGN), CC BY 4.0, y Catastro
+- Relieve: Modelo Digital del Terreno MDT05, (c) Instituto Geografico Nacional, CC BY 4.0
+- Color de tejados y suelo, arboles: ortofoto PNOA, (c) Instituto Geografico Nacional, CC BY 4.0
+- Alturas y cuerpos de los edificios, portales y piscinas: Direccion General del Catastro (consulta del 28-12-2026)
+- Carreteras, rotondas, variante, autovia, via del tren, caminos, muros, lineas electricas y escaleras de fuera del casco:
+  zonas de peatones y pasos a pie (archivo apie.js),
+  (c) colaboradores de OpenStreetMap, licencia ODbL (https://www.openstreetmap.org/copyright)
+- Suelo de todo el mapa: foto aerea PNOA (archivo afueras.js), (c) Instituto Geografico Nacional, CC BY 4.0, reducida y con el color ajustado
+- Edificios de las afueras: Direccion General del Catastro (consulta del 29-12-2026)
+- Fachadas de Cerro Pinar y alrededores (30-12-2026): vistas en el servicio de fotos de fachada de la Direccion General del Catastro, solo como referencia; no se usa ninguna foto
+- Uso, antiguedad y estado de los edificios (archivo estado.js): Direccion General del Catastro
+- Suelo de la Plaza del Navarro: dibujado siguiendo la foto aerea PNOA, (c) Instituto Geografico Nacional, CC BY 4.0. Firme de caminos y carreteras: (c) colaboradores de OpenStreetMap, ODbL
+- Tapias y patios: lindes de parcela de la Direccion General del Catastro (consulta del 29-12-2026) y foto aerea PNOA, (c) Instituto Geografico Nacional, CC BY 4.0
+- Fachadas: Wikimedia Commons y "multimodaal" en Mapillary, CC BY-SA 4.0
+
+Bibliotecas
+- three.js r188, (c) 2010-2026 Three.js Authors, licencia MIT (https://threejs.org)
+- PeerJS, licencia MIT (https://peerjs.com)
+
+Texturas, relieves, cielo, vegetacion, personajes y vehiculos del juego:
+generados por codigo dentro del propio juego. Salvo la foto aerea del suelo (PNOA), no hay fotos, modelos ni texturas de terceros.
+Las marcas de las gasolineras son inventadas.
+
+Personajes, bandas e historia son inventados; los comercios del pueblo no tienen nada que ver.
