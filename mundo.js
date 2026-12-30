@@ -9,13 +9,13 @@ const VIAS = [...pueblo.calles.filter(v => v.length > 5 && !/Circuito/.test(v.no
 let cercaV = { t: -9, L: VIAS, G: VIAS }; const viasCerca = () => { if (reloj-cercaV.t > 1.2) { const f = V => V.some((q, i) => i%3 == 0 && Math.abs(q.x-foco.x) < 190 && Math.abs(q.z-foco.z) < 190), L = [...VIAS, ...VIASF].filter(f), G = L.filter(V => !V.af || V.cl > 3); cercaV = { t: reloj, L: L.length ? L : VIAS, G: G.length ? G : VIAS }; } return cercaV; };
 
 /* ================= caminos ================= */
-const casa0 = PX(655, 1780), alcanza = rutaHasta(casa0[0], casa0[1]); // a dónde se puede llegar por las calles
+const casa0 = PX(655, 1780), alcanza = Uint8Array.from(rutaHasta(casa0[0], casa0[1]), v => v < 1e9 ? 0 : 1); // a dónde se puede llegar por las calles
 // por dónde cabe un coche sin quedarse encerrado: se inunda el mapa desde la plaza usando solo huecos anchos
 const cocheV = (() => { const V = new Uint8Array(RW*RH), T = pistas[0].T[0], Q = [celda(T.x, T.z)]; V[Q[0]] = 1; for (let i = 0; i < Q.length; i++) for (const d of [1, -1, RW, -RW]) { const e = Q[i]+d; if (!V[e] && paso2[e] && paso2[e] < 9) { V[e] = 1; Q.push(e); } } return V; })();
 const cabe = (x, z) => !!cocheV[celda(x, z)];
 function paraCoche(x, z, max = 90, hueco = 1.5) { if (cabe(x, z) && campo(x, z) > hueco) return { x, z, cerca: 1 }; let b = null; const n = Math.ceil(max/CEL); for (let R = 1; R <= n; R++) { for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) { if (Math.max(Math.abs(i), Math.abs(j)) != R) continue; const c = celda(x+i*CEL, z+j*CEL); if (!cocheV[c]) continue; const [X, Z] = centro(c), d = Math.hypot(X-x, Z-z); if (campo(X, Z) > hueco && (!b || d < b.d)) b = { x: X, z: Z, d, cerca: 1 }; } if (b && b.d <= R*CEL) break; } return b || (hueco > 1.1 ? paraCoche(x, z, max*1.5, hueco-.2) : cerca(x, z, .8)); } // nunca se devuelve un punto encerrado: antes un paquete de «El recadero» caía dentro de una manzana
 function sitio(px, py, hueco = 2.6) { const [x, z] = PX(px, py); return cerca(x, z, hueco*.72); } // los huecos venían pensados para el mapa ampliado
-function cerca(x, z, hueco = 2.6) { for (let R = 0; R < 60; R++) for (let i = 0, n = R ? 8+R*3 : 1; i < n; i++) { const a = i/n*TAU, X = x+Math.cos(a)*R*1.2, Z = z+Math.sin(a)*R*1.2; if (campo(X, Z) > hueco && alcanza[celda(X, Z)] < 1e9) return { x: X, z: Z }; } return { x, z }; }
+function cerca(x, z, hueco = 2.6) { for (let R = 0; R < 60; R++) for (let i = 0, n = R ? 8+R*3 : 1; i < n; i++) { const a = i/n*TAU, X = x+Math.cos(a)*R*1.2, Z = z+Math.sin(a)*R*1.2; if (campo(X, Z) > hueco && !alcanza[celda(X, Z)]) return { x: X, z: Z }; } return { x, z }; }
 // hueco para dejar un vehículo sin tapar la calzada: las calles de verdad no dan para dejarlo en medio
 // un coche se deja a lo largo de la calle, no atravesado
 function alHilo(p) { let b = 1e9, a = 0; for (const V of pistas) for (const q of V.T) { const d = (q.x-p.x)**2+(q.z-p.z)**2; if (d < b) { b = d; a = Math.atan2(q.tx, q.tz); } } return b < 900 ? a : azar(TAU); }
