@@ -1470,7 +1470,7 @@ else camY = giro;
               tCambioBar = 35;
             }
           }
-          if (!interiorActual && dist(pos(), lider) < 15 && (tBrindis -= dt) <= 0) {
+          if (!interiorActual && !corro.g && dist(pos(), lider) < 15 && (tBrindis -= dt) <= 0) {
             tBrindis = 25;
             nota('Testigos del CuttySark: "¡Venga, una rondita más!"', 3.5);
           }
@@ -1508,6 +1508,7 @@ else camY = giro;
     };
 
     // para los interiores que viven en su propio archivo (casino.js)
+    window.TESTIGOS = { G: cuttyGroup, corro, punto: puntoCutty, pena: posPena, puerta: pPenaEnt }; // para enemigo.js
     window.LOCALES = { INTERIORES, entra: entraInterior, sale: salirInterior, puerta: ponPuertaSalida, levanta, brillo, sofa, taburete, botella, vaso, lampara, sueloDe: calcFloorY, sdf: sdfCajaRot, get actual() { return interiorActual; } };
     for (const k in INTERIORES) for (const q of INTERIORES[k].salas || []) q.visible = false;
     console.log('%c[MOD Oropesa v5] Cargado correctamente', 'color:#4ade80;font-weight:bold');

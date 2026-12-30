@@ -1,4 +1,4 @@
-OROPESA SIN LEY v33 - COMO JUGARLO Y COMO EDITARLO
+OROPESA SIN LEY v34 - COMO JUGARLO Y COMO EDITARLO
 
 PARA JUGAR
 1. Descomprime el ZIP entero (no lo abras desde dentro del ZIP).
@@ -36,6 +36,8 @@ apie.js       Por donde solo se puede ir a pie.
 fps.js        Contador de fotogramas de la esquina (se quita en Pausa).
 reloj.js      Interior del burguer El Reloj: barra, relojes, carta y el calvo que te mira.
 fumar.js      Fumar, el tabaco del estanco y las teclas que se ven junto a los botones.
+enemigo.js    Mision secreta "El enemigo publico n 1": dialogos, fases, las tres rutas y sus finales.
+enemigo_motor.js  Escenas de la mision: camaras, gestos, subtitulos, decisiones, carteles, corona y banda.
 vecindad.js   Pedri (frases, tienda, rutina), la mochila y Miguel el rockero (frases, rutas, gestos y su voz).
 accion.js     Persecuciones, peleas, ladrones, juego de ritmo y petardos que usan las misiones.
 caras.js      Las caras en caricatura. Cada persona es una ficha dentro de FICHAS (piel, pelo, cejas, nariz, barba, ojos).
