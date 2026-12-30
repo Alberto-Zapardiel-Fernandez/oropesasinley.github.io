@@ -5,7 +5,7 @@ const NEGOCIOS = [
   { n: 'CHURRERÍA|SERRANO', la: 39.917632, lo: -5.174079, t: 'bar', c: '#7a3b1c', f: '#7a3b1c', x: '#ffe7bf', w: 5, tol: ['#c8782c','#fff4df'] },
   { n: 'EL INFANTE', la: 39.91903495, lo: -5.172456, t: 'bar', c: '#5b1622', f: '#5b1622', x: '#f3dba4', w: 5.4, tol: ['#7c1f2e','#7c1f2e'] },
   { n: 'LOS ARCOS', la: 39.91887, lo: -5.1719375, t: 'bar', c: '#2f4a34', f: '#2f4a34', x: '#f6ecd0', w: 5.2, tol: ['#2f5a3c','#f3efe0'] },
-  { n: 'BURGER|EL RELOJ', la: 39.91635028, lo: -5.17441638, t: 'bar', c: '#23262b', f: '#23262b', x: '#ffc64a', w: 4.6, tol: ['#c2262e','#ffffff'] },
+  { n: 'BURGER|EL RELOJ', la: 39.91635028, lo: -5.17441638, t: 'bar', c: '#23262b', f: '#23262b', x: '#ffc64a', w: 4.6, tol: ['#e8862a','#dd7420'] },
   { n: 'LA PERLA', la: 39.91706265, lo: -5.17494301, t: 'bar', c: '#174a6b', f: '#174a6b', x: '#f4f8fb', w: 4.6, tol: ['#1c5a83','#ffffff'] },
   { n: 'PONME OTRA', la: 39.91726404, lo: -5.17484879, t: 'bar', c: '#1d1d1f', f: '#1d1d1f', x: '#f5b93a', w: 5, tol: ['#d99a1f','#d99a1f'] },
   { n: 'CASA CARLOS', la: 39.91746735, lo: -5.17479019, t: 'bar', c: '#6b2417', f: '#6b2417', x: '#f8e6c3', w: 5.4, tol: ['#8c2f1d','#f6e8cf'] },

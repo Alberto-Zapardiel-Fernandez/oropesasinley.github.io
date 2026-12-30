@@ -1,4 +1,4 @@
-OROPESA SIN LEY v31b - COMO JUGARLO Y COMO EDITARLO
+OROPESA SIN LEY v32 - COMO JUGARLO Y COMO EDITARLO
 
 PARA JUGAR
 1. Descomprime el ZIP entero (no lo abras desde dentro del ZIP).
@@ -21,6 +21,7 @@ campo.js      Levanta las afueras en 3D: letras de OROPESA, gasolineras, estacio
 calco.js      Tapias y patios calcados del Catastro y la foto aerea.
 vistas.js     Aspecto de las tapias de cada casa, segun la foto de fachada del Catastro.
 cierres.js    Une cada tapia con la casa o la tapia de al lado. Se genera solo.
+ancho.js      Esquinas retiradas en la calle Botica para que pase un coche.
 estado.js     Naves antiguas, naves modernas, ruinas y edificios deteriorados, segun el Catastro.
 charla.js     Chat de jugadores online (boton junto al mapa, tecla Y).
 plano.js      Mapa grande: que se ve al abrirlo y botones para enseñar cada tipo.
@@ -33,6 +34,8 @@ arboles.js    Especies de arboles, hojas, y como se ven de cerca y de lejos.
 cieloabierto.js, lote.js   Luz del cielo en las calles y agrupado de piezas para que vaya fluido.
 apie.js       Por donde solo se puede ir a pie.
 fps.js        Contador de fotogramas de la esquina (se quita en Pausa).
+reloj.js      Interior del burguer El Reloj: barra, relojes, carta y el calvo que te mira.
+fumar.js      Fumar, el tabaco del estanco y las teclas que se ven junto a los botones.
 vecindad.js   Pedri (frases, tienda, rutina), la mochila y Miguel el rockero (frases, rutas, gestos y su voz).
 accion.js     Persecuciones, peleas, ladrones, juego de ritmo y petardos que usan las misiones.
 caras.js      Las caras en caricatura. Cada persona es una ficha dentro de FICHAS (piel, pelo, cejas, nariz, barba, ojos).
