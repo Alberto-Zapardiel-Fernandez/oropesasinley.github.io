@@ -3,7 +3,7 @@ OROPESA SIN LEY v29 - COMO JUGARLO Y COMO EDITARLO
 PARA JUGAR
 1. Descomprime el ZIP entero (no lo abras desde dentro del ZIP).
 2. Entra en la carpeta juego y abre index.html con Chrome o Edge.
-Version de internet: https://oropesasinley.github.io/
+Version de internet: https://oropesasinley.pages.dev/
 
 PARA EDITAR
 No hay que instalar ni compilar nada: son archivos de texto.

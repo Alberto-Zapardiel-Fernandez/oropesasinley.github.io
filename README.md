@@ -2,7 +2,7 @@
 
 Videojuego 3D para el navegador, ambientado en Oropesa (Toledo), con el pueblo a escala real: 1 unidad = 1 metro.
 
-**Jugar:** https://oropesasinley.github.io/
+**Jugar:** https://oropesasinley.pages.dev/
 
 Funciona con teclado y ratón o con controles táctiles, sin instalar nada. Publicado con permiso del autor del juego original.
 
