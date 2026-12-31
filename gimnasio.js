@@ -8,7 +8,7 @@ if (window.LOCALES) (() => {
     jero: { cara: 'jero', camisa: '#d9d6cc', manga: 'corta', pan: '#1d2d5c', zap: '#e9e7e0', pelo: '#4a3f38', piel: '#cf9a76', kilos: .08 },
     momo: { cara: 'momo', camisa: '#e8e4da', manga: 'corta', pan: '#3f5f8a', zap: '#f0ece2', pelo: '#d3a95a', piel: '#ecc0a2', kilos: -.5 },
     disco1: { camisa: '#e2762a', manga: 'corta', falda: '#5a2a7a', pelo: '#5a2f1a', coleta: 1, piel: '#e0b090', zap: '#f0e8d8' } }); Object.assign(VOZ, { Jero: 138, Momo: 176, 'La de la disco': 232 });
-  const CHICA = !!window.TEX_CHICA, lienzo = (w, h, q) => { const c = document.createElement('canvas'); c.width = w; c.height = h; q(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t; }, lam = (h, o) => new THREE.MeshLambertMaterial({ color: color(h), ...o });
+  const CHICA = !!window.TEX_CHICA, lienzo = (w, h, q) => NUCLEO.lienzo(w, h, q, { sem: [() => sem, v => { sem = v; }] }), lam = (h, o) => new THREE.MeshLambertMaterial({ color: color(h), ...o });
   let sem = 4099; const rn = (a = 1, b = 0) => { sem = (sem*16807)%2147483647; return b+(a-b)*(sem/2147483647); }, el = L => L[Math.floor(rn(L.length))];
 
   /* ================= la planta: x va por la calle Las Monjas hasta el chaflán; z negativa, hacia dentro ================= */

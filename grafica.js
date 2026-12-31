@@ -162,7 +162,7 @@ c+=(fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))-.5)/
   /* ================= un cuadro ================= */
   const info = { calls: 0, triangles: 0 };
   function prepara(r, d) { R = r; dinamicos = d; }
-  function pinta(E, cam, sol, centro) { R.info.autoReset = false; R.info.reset(); E.updateMatrixWorld(); const au = E.autoUpdate; E.autoUpdate = false; luces(cam.position, performance.now()/1000); if (ALTA) { U.uGd.value.w = R.toneMappingExposure; uF.e.value = R.toneMappingExposure; }
+  function pinta(E, cam, sol, centro) { R.info.autoReset = false; R.info.reset(); NUCLEO.matrices(E); const au = E.autoUpdate; E.autoUpdate = false; luces(cam.position, performance.now()/1000); if (ALTA) { U.uGd.value.w = R.toneMappingExposure; uF.e.value = R.toneMappingExposure; }
     if (Q.vivas) sombrasVivas(E, sol, centro); info.vivas = R.info.render.calls;
     if (Q.nivel > 0) { medida(); R.setRenderTarget(rt); R.render(E, cam); info.calls = R.info.render.calls; info.triangles = R.info.render.triangles; uAO.tD.value = uBl.tD.value = rt.depthTexture; uAO.nf.value.set(cam.near, cam.far); uAO.p.value.set(1/cam.projectionMatrix.elements[0], 1/cam.projectionMatrix.elements[5], 0, 0);
       const ao = Q.nivel > 1; if (ao) { dibujaPaso(mAO, rAO); uBl.tA.value = rAO.texture; uBl.d.value.set(1/rAO.width, 0); dibujaPaso(mBl, rAO2); uBl.tA.value = rAO2.texture; uBl.d.value.set(0, 1/rAO.height); dibujaPaso(mBl, rAO); } uF.tA.value = ao ? rAO.texture : vacia;

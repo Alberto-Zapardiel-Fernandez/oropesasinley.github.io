@@ -8,7 +8,7 @@ if (window.LOCALES) (() => {
     burguero: { camisa: '#1f2124', manga: 'corta', pan: '#23262b', zap: '#1b1c1f', pelo: '#2a1c14', gorra: '#d9741c', piel: '#d29c78', kilos: .15 },
     clienta: { camisa: '#8a3f5f', pan: '#2d3a50', zap: '#e9e4d8', pelo: '#6b4326', coleta: 1, piel: '#e0b090' }, cliente: { camisa: '#3f6a4a', manga: 'corta', pan: '#4a4640', zap: '#2a211b', pelo: '#33241a', corto: 1, piel: '#cf9a76' } }); Object.assign(VOZ, { 'El calvo': 96, 'El del Reloj': 150 });
   const CHICA = !!window.TEX_CHICA, HW = 4.3, HD = 4.9, H = 3.1, AM = '#ecc169', LAD = '#efdacf', MAD = '#6a3f22', MAD2 = '#8a5630', CR = '#c3c8cc';
-  const lienzo = (w, h, q) => { const e = CHICA ? .5 : 1, c = document.createElement('canvas'); c.width = w*e; c.height = h*e; const x = c.getContext('2d'); x.scale(e, e); q(x, w, h); const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t; };
+  const lienzo = (w, h, q) => NUCLEO.lienzo(w, h, q, { e: CHICA ? .5 : 1 });
 
   /* ================= la sala ================= */
   const pu = f.q.v.find(v => v.t == 'p'), U = (pu.x-.5)*f.w, fuera = d => [f.x+Math.cos(f.r)*U+Math.sin(f.r)*d, f.z-Math.sin(f.r)*U+Math.cos(f.r)*d], p0 = cerca(...fuera(1.3), .5);

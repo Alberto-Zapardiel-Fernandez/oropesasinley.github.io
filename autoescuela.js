@@ -6,7 +6,7 @@ if (window.LOCALES) (() => {
     profe: { camisa: '#3d6f8f', pan: '#2b2e38', zap: '#2a211b', pelo: '#5a3424', coleta: 1, gafas: 1, piel: '#e2b496', kilos: .1 },
     alum1: { camisa: '#c9603a', capucha: 1, pan: '#2b3040', zap: '#f0ece2', pelo: '#2a1a12', piel: '#d8a078', kilos: -.2 }, alum2: { camisa: '#7d5aa0', pan: '#3a4a66', zap: '#e9e4d8', pelo: '#8a5a30', coleta: 1, piel: '#e6bda2' }, alum3: { camisa: '#3f6a4a', manga: 'corta', pan: '#4a4640', zap: '#2a211b', pelo: '#1f1712', gafas: 1, piel: '#cf9a76' } }); Object.assign(VOZ, { 'La profe': 205 });
   const CHICA = !!window.TEX_CHICA, HW = 4.8, HD = 6.4, H = 3.05, AZ = '#24262a', ORO = '#f2c230', GR = '#e9ecee', MAD = '#b98a58', MAD2 = '#9a6d3f', NEG = '#1d1f22', CR = '#b9bfc4', PI = Math.PI;
-  const lienzo = (w, h, q) => { const e = CHICA ? .5 : 1, c = document.createElement('canvas'); c.width = w*e; c.height = h*e; const x = c.getContext('2d'); x.scale(e, e); x.textAlign = 'center'; x.textBaseline = 'middle'; q(x, w, h); const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t; };
+  const lienzo = (w, h, q) => NUCLEO.lienzo(w, h, q, { e: CHICA ? .5 : 1, centro: 1 });
   const LET = '"Barlow Semi Condensed",Arial,sans-serif';
   const pu = f.q.v.find(v => v.t == 'p'), U = (pu.x-.5)*f.w, fuera = d => [f.x+Math.cos(f.r)*U+Math.sin(f.r)*d, f.z-Math.sin(f.r)*U+Math.cos(f.r)*d], p0 = cerca(...fuera(1.15), .5);
   const MOS = { x: -2.75, z: 3.35 }, MESAS = [[-1.55, -.9], [1.35, -.9], [-1.55, -2.75], [1.35, -2.75]], PC = [-3.3, -1.75, -.2], SIM = { x: 3.75, z: .95 }, ESP = { x: 3.0, z: 3.15 };
