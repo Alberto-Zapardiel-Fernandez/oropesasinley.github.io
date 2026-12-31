@@ -320,6 +320,7 @@ else camY = giro;
         sentado = null;
         interiorActual = null;
         if (r && r.ext) { J.x = r.ext.x; J.z = r.ext.z; J.y = alto(J.x, J.z); }
+        if (r) setTimeout(() => { if (interiorActual != r) E.traverse(m => { if (!m.material || !m.matrixWorld) return; const e = m.matrixWorld.elements; if (Math.abs(e[12]-r.cx) < (r.hw || 12)+4 && Math.abs(e[14]-r.cz) < (r.hd || 12)+4) NUCLEO.sueltaLocal(m); }); }, 4000); // sus carteles dejan sitio
       });
     }
     function ponPuertaSalida(g, r) {

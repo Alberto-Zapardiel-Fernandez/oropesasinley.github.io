@@ -8,7 +8,7 @@ if (window.LOCALES) (() => {
     crupier: { camisa: '#6b1420', abierta: '#f4f1ea', pan: '#17181b', zap: '#0f0f10', pelo: '#201814', piel: '#d8a686' }, crupiera: { camisa: '#6b1420', abierta: '#f4f1ea', pan: '#17181b', zap: '#0f0f10', pelo: '#5a3520', coleta: 1, piel: '#e0b294' },
     portero: { camisa: '#15161a', abierta: '#f4f1ea', pan: '#15161a', zap: '#0c0c0d', pelo: '#1a1614', gafas: 1, piel: '#a87452', kilos: .35 } }); Object.assign(VOZ, { Lola: 238, Portero: 104 });
   const bolita = (o, x, y, z, r, c) => o.geo(new THREE.SphereGeometry(r, 8, 6), c, x, y, z);
-  const color_ = h => color(h), lam = (h, o) => new THREE.MeshLambertMaterial({ color: color_(h), ...o }), lienzo = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t; };
+  const color_ = h => color(h), lam = (h, o) => new THREE.MeshLambertMaterial({ color: color_(h), ...o }), lienzo = (w, h, f) => NUCLEO.lienzo(w, h, f);
   const LETRA = '"Alfa Slab One",Georgia,serif', luzTex = (t, k = .8) => new THREE.MeshLambertMaterial({ map: t, emissiveMap: t, emissive: '#ffffff', emissiveIntensity: k });
 
   /* ================= dibujos de las máquinas ================= */

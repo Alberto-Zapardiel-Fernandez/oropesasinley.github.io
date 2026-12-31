@@ -4,7 +4,7 @@ if (window.LOCALES && window.CASINO) (() => {
   Object.assign(ASPECTO, {
     limonero: { camisa: '#c9bf9c', manga: 'corta', pan: '#4a4a4e', zap: '#3a2a20', pelo: '#b9b5ad', corto: 1, piel: '#96603f', panza: 1.25, ceja: 1 },
     estanquero: { camisa: '#5f6b52', abierta: '#e6e9ea', pan: '#3a3d42', zap: '#241c18', pelo: '#6f665c', calvo: 1, gafas: 1, piel: '#dba889' } }); Object.assign(VOZ, { Limonero: 112, Estanquero: 190 });
-  const lienzo = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t; }, lam = (h, o) => new THREE.MeshLambertMaterial({ color: color(h), ...o });
+  const lienzo = (w, h, f) => NUCLEO.lienzo(w, h, f, { sem: [() => sem, v => { sem = v; }] }), lam = (h, o) => new THREE.MeshLambertMaterial({ color: color(h), ...o });
   let sem = 71; const rn = (a = 1, b = 0) => { sem = (sem*16807)%2147483647; return b+(a-b)*(sem/2147483647); }, el = L => L[Math.floor(rn(L.length))];
 
   /* ================= la sala: pasillo de unos 4,5 m de la puerta al mostrador ================= */
