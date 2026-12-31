@@ -33,6 +33,8 @@ const CINE = (() => {
     mesa: t => [[3, -.6, 0, .1], [4, -1.0, 0, .16], [5, -.6, 0, -.1], [6, -1.0, 0, -.16], [2, .05+Math.sin(t*1.7)*.04, Math.sin(t*.9)*.12, 0]],
     aplaude: t => { const k = .16+Math.abs(Math.sin(t*9))*.22; return [[3, -.95, .5-k, .05], [4, -1.0, 0, .35-k], [5, -.95, k-.5, -.05], [6, -1.0, 0, k-.35]]; },
     pancarta: t => [[3, -2.75, 0, -.12+Math.sin(t*3)*.05], [4, -.1, 0, 0], [5, -2.75, 0, .12+Math.sin(t*3)*.05], [6, -.1, 0, 0]],
+    cabeza: t => [[3, -2.35, 0, .28], [4, -1.75, 0, .5+Math.sin(t*6)*.04], [5, -2.35, 0, -.28], [6, -1.75, 0, -.5-Math.sin(t*6)*.04], [2, .12+Math.sin(t*5)*.05, Math.sin(t*3)*.18, 0]],
+    tel: t => [[3, -.72, .25, .1], [4, -2.3, 0, .32], [5, .05+Math.sin(t*2.2)*.18, 0, .16], [6, -.55, 0, 0], [2, .05, .12+Math.sin(t*1.3)*.1, .1]],
     mano: t => [[3, -.35, 0, -.25], [4, -2.2, 0, -.35+Math.sin(t*9)*.35]] };
   const gesto = (e, n, s = 2) => { if (!e || !e.m || !e.m.B) return; if (!n) return void GES.delete(e); const g = GES.get(e); if (g && g.n == n) g.s = Math.max(g.s, r_()-g.t0+s); else GES.set(e, { n, t0: r_(), s }); };
   function mueve() { const t = r_(); for (const [e, g] of GES) { const k0 = t-g.t0; if (e.fuera || k0 > g.s) { GES.delete(e); continue; } if (!e.m.visible) continue; const k = Math.min(1, k0/.22, Math.max(0, (g.s-k0)/.25)); for (const [i, x, y, z] of POSE[g.n](k0)) { const r = e.m.B[i].rotation; r.set(r.x+(x-r.x)*k, r.y+(y-r.y)*k, r.z+(z-r.z)*k); } } for (const [e, h] of ALZA) if (e.fuera) ALZA.delete(e); else e.m.position.y = (GRAFICA.interior ? GRAFICA.interior.floorY : alto(e.x, e.z))+h; }

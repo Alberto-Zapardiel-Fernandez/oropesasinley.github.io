@@ -1,4 +1,4 @@
-OROPESA SIN LEY v36 - COMO JUGARLO Y COMO EDITARLO
+OROPESA SIN LEY v37 - COMO JUGARLO Y COMO EDITARLO
 
 PARA JUGAR
 1. Descomprime el ZIP entero (no lo abras desde dentro del ZIP).
@@ -37,6 +37,8 @@ fps.js        Contador de fotogramas de la esquina (se quita en Pausa).
 reloj.js      Interior del burguer El Reloj: barra, relojes, carta y el calvo que te mira.
 fumar.js      Fumar, el tabaco del estanco y las teclas que se ven junto a los botones.
 enemigo.js    Mision secreta "El enemigo publico n 1": dialogos, fases, las tres rutas y sus finales.
+autoescuela.js Interior de la autoescuela: aula, simulador, test y sala de espera.
+bmw.js        Mision "El BMW no se toca": dialogos, pistas, los tres sospechosos y el final.
 enemigo_motor.js  Escenas de la mision: camaras, gestos, subtitulos, decisiones, carteles, corona y banda.
 vecindad.js   Pedri (frases, tienda, rutina), la mochila y Miguel el rockero (frases, rutas, gestos y su voz).
 accion.js     Persecuciones, peleas, ladrones, juego de ritmo y petardos que usan las misiones.
