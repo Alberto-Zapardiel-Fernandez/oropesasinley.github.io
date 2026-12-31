@@ -1,4 +1,4 @@
-OROPESA SIN LEY v38 - COMO JUGARLO Y COMO EDITARLO
+OROPESA SIN LEY v39 - COMO JUGARLO Y COMO EDITARLO
 
 PARA JUGAR
 1. Descomprime el ZIP entero (no lo abras desde dentro del ZIP).
@@ -25,6 +25,7 @@ ancho.js      Esquinas retiradas en la calle Botica para que pase un coche.
 estado.js     Naves antiguas, naves modernas, ruinas y edificios deteriorados, segun el Catastro.
 charla.js     Chat de jugadores online (boton junto al mapa, tecla Y).
 plano.js      Mapa grande: que se ve al abrirlo y botones para enseñar cada tipo.
+carta.js      Dibujo del mapa y sus colores (const C): tierra oscura, calles claras y halo azul. Lo usan el grande y el redondo.
 canito.js     Mision de Canito: portales de la plaza y pedradas en el olivar (personajes inventados).
 casino.js     La Erotica: edificio, sala, barra, ruleta, maquinas y baile (por dentro es inventado, solo dinero del juego).
 coches.js     Los coches: medidas de cada modelo (const M), faros, llantas e interior. El de Gusi es "gus".
